@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Todo App</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header>
+            <h1>📝 My Todo App</h1>
+
+            <div class="theme-toggle">
+                <button id="themeBtn">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+            </div>
+        </header>
+
+        <!-- Date -->
+        <div class="date" id="date"></div>
+
+        <!-- Search -->
+        <div class="search-box">
+            <input
+                type="text"
+                id="search"
+                placeholder="🔍 Search Task..."
+            >
+        </div>
+
+        <!-- Add Todo -->
+        <div class="input-area">
+
+            <input
+                type="text"
+                id="todoInput"
+                placeholder="Enter your task..."
+            >
+
+            <button id="addBtn">
+                <i class="fa-solid fa-plus"></i>
+                Add
+            </button>
+
+        </div>
+
+        <!-- Filter Buttons -->
+
+        <div class="filters">
+
+            <button class="filter active" data-filter="all">
+                All
+            </button>
+
+            <button class="filter" data-filter="active">
+                Active
+            </button>
+
+            <button class="filter" data-filter="completed">
+                Completed
+            </button>
+
+        </div>
+
+        <!-- Todo List -->
+
+        <ul id="todoList"></ul>
+
+        <!-- Empty Message -->
+
+        <div class="empty" id="empty">
+            <i class="fa-solid fa-list-check"></i>
+            <h2>No Tasks Found</h2>
+            <p>Add your first task.</p>
+        </div>
+
+        <!-- Footer -->
+
+        <footer>
+
+            <div class="counter">
+                <span>Total :
+                    <strong id="total">0</strong>
+                </span>
+
+                <span>Completed :
+                    <strong id="completed">0</strong>
+                </span>
+
+                <span>Remaining :
+                    <strong id="remaining">0</strong>
+                </span>
+            </div>
+
+            <button id="clearCompleted">
+                <i class="fa-solid fa-trash"></i>
+                Clear Completed
+            </button>
+
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
